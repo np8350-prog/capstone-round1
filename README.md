@@ -63,8 +63,11 @@ The Groundwork diagnostic endpoint failed to save reports in production during t
 ## Setup
 
 This repo is documentation and evidence, not a runnable application. The diagnostic engine it calls
-(Groundwork's Use Case Readiness module) lives in a separate private repository and is deployed at
-`https://groundwork-nelly15.vercel.app`.
+(Groundwork's Use Case Readiness module) lives in a separate private repository. The live tool is at
+`https://brainyfuture.com/groundwork/audit`.
+
+Since Sep 2026, development continues in a private repo (groundwork-workspace). The live tool is at
+brainyfuture.com/groundwork/audit.
 
 To inspect the dashboard: open `dashboard/dashboard.twbx` in Tableau Desktop.
 To inspect the POC: see `n8n/workflow_documentation.md` and the redacted `n8n/workflow.json`.
