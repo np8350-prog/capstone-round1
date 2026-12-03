@@ -16,7 +16,7 @@ Fix Router plus incident-grounded evidence.
 
 ## The scenario
 
-Chleo, CEO of BrainyFuture, is worried her ten consultants each judge AI risk differently. Jane, CEO of
+Chloe, CEO of BrainyFuture, is worried her ten consultants each judge AI risk differently. Jane, CEO of
 a mid-size consumer lending fintech, wants AI help with slow, manual complaint handling, but is afraid
 of unexplainable AI credit decisions. Full story: `research/sector_research.md`.
 

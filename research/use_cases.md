@@ -31,15 +31,15 @@ trust the platform blindly. She can see which specific risk was flagged and why.
 
 ## Use case 3: Give BrainyFuture leadership a live view of engagement risk across the agency
 
-**What it is.** A dashboard view, for Chleo, showing risk patterns across engagements, grounded in the
+**What it is.** A dashboard view, for Chloe, showing risk patterns across engagements, grounded in the
 AI Incident Database rather than internal data alone, since BrainyFuture does not yet have a large
 internal engagement history to draw on.
 
-**Why it fits BrainyFuture's size.** At ten consultants, Chleo cannot personally review every engagement.
+**Why it fits BrainyFuture's size.** At ten consultants, Chloe cannot personally review every engagement.
 A live, aggregate risk view lets her manage quality at the agency level instead of the individual level.
 
 **Why it fits Jane's fear, indirectly.** It proves the audit-before-automate discipline is not
-case-by-case improvisation. It is a standing practice Chleo can point to before Jane ever asks.
+case-by-case improvisation. It is a standing practice Chloe can point to before Jane ever asks.
 
 ## Out of scope for Round 1
 

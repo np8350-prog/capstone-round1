@@ -21,7 +21,7 @@ the tool flags.
 ## Phase 3: Standard practice (Week 6 onward)
 
 Diagnosis-before-recommendation becomes a standard step for every new client engagement, not optional.
-Chleo gets a shared, standardized record across all ten consultants instead of ten private judgment
+Chloe gets a shared, standardized record across all ten consultants instead of ten private judgment
 calls.
 
 ## Assumptions, stated plainly

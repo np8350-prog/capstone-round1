@@ -2,7 +2,7 @@
 
 ## What this proves
 
-Chleo and Jane's shared fear is an AI making a decision nobody can explain. This is the direct answer:
+Chloe and Jane's shared fear is an AI making a decision nobody can explain. This is the direct answer:
 every diagnosis Groundwork's Use Case Readiness module runs is traced, input and output both, visible
 and inspectable, not a black box.
 

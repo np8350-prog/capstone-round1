@@ -24,7 +24,7 @@ This use case is diagnosed first by Groundwork's Use Case Readiness tool, Brainy
 - Jane, CEO: wants faster complaint handling, without regulatory or reputational risk.
 - Jane's support team: wants less manual drafting work, without losing control over what gets sent.
 - Jane's customers: want fast, accurate replies, and to know when they are talking to an AI.
-- Chleo, BrainyFuture CEO: wants a consistent, defensible standard applied across all ten consultants, not personal judgment case by case.
+- Chloe, BrainyFuture CEO: wants a consistent, defensible standard applied across all ten consultants, not personal judgment case by case.
 - BrainyFuture consultants: need a tool that gives them a clear verdict and evidence, not just a guess.
 
 ## Success Criteria
